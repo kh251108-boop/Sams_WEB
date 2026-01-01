@@ -1,0 +1,143 @@
+* { box-sizing: border-box; }
+body{
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: #fff;
+  color: #222;
+}
+.green-header {
+    background-color: #006c35;
+    height: 80px;
+    width: 100%;
+}
+
+.top {
+    background-color: #006c35;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.headerLeft {
+    display: flex;
+    align-items: center;
+}
+
+.logoImg {
+    width: 45px;
+    margin-right: 10px;
+}
+
+.logoText .ar {
+    color: white;
+    font-size: 14px;
+}
+
+.logoText .en {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+.logoText .sub {
+    font-size: 12px;
+}
+
+.centerTitle {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 18px;
+}
+
+.navLinks{
+  padding: 0 24px 10px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 13px;
+}
+.navLinks a{
+  color: #1a0dab;
+  text-decoration: underline;
+  margin-right: 10px;
+}
+
+.page{
+  padding: 0 24px 30px;
+  max-width: 900px;
+}
+
+h1{
+  font-size: 34px;
+  margin: 12px 0 12px;
+  font-weight: 700;
+}
+
+.searchRow{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.field{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+.field input{
+  width: 160px;
+  height: 20px;
+  border: 1px solid #777;
+  padding: 2px 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+.dateField input{
+  width: 90px;
+}
+
+.btn{
+  height: 22px;
+  padding: 0 10px;
+  border: 1px solid #777;
+  background: #eee;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+h2{
+  font-size: 26px;
+  margin: 16px 0 8px;
+  font-weight: 700;
+}
+
+.desc{
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.contact{
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.social{
+  margin: 0 0 10px;
+  padding-left: 22px;
+  font-size: 14px;
+}
+
+.access{
+  font-size: 14px;
+  color: #1a0dab;
+  text-decoration: underline;
+}
